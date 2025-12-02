@@ -14,19 +14,19 @@ public class App {
         System.out.println();
         switch (opcion) {
             case 1:
-                System.out.println("¿Antonio Lobato?\n");
+                System.out.println("¿Antonio Lobato?");
                 break;
             case 2:
-                System.out.println("Albion online es un mmorpg no lineal en el que escribes tu propia ...\n");
+                System.out.println("Albion online es un mmorpg no lineal en el que escribes tu propia ...");
                 break;
             case 3:
-                System.out.println("Breaking Bad es una buena serie\n");
+                System.out.println("Breaking Bad es una buena serie");
                 break;
             default:
-                System.out.println("No se de ese tema\n");
+                System.out.println("No se de ese tema");
                 break;
         }
-        
+        System.out.println("Adios\n");
         scn.close();
     }
 }
