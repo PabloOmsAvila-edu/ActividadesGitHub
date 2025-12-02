@@ -8,9 +8,25 @@ public class App {
         System.out.println("¿De que quieres hablar?");
         System.out.println("1. Coches");
         System.out.println("2. Videojuegos");
-        System.out.println("3. Peliculas\n");
+        System.out.println("3. Television\n");
         System.out.print("Introduce una opcion: ");
         opcion = scn.nextInt();
+        System.out.println();
+        switch (opcion) {
+            case 1:
+                System.out.println("¿Antonio Lobato?\n");
+                break;
+            case 2:
+                System.out.println("Albion online es un mmorpg no lineal en el que escribes tu propia ...\n");
+                break;
+            case 3:
+                System.out.println("Breaking Bad es una buena serie\n");
+                break;
+            default:
+                System.out.println("No se de ese tema\n");
+                break;
+        }
+        
         scn.close();
     }
 }
